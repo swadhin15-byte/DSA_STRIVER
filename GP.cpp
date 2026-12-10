@@ -5,6 +5,6 @@ int main(){
     cout<<"enter times:";
     cin>>n;
     for(int i=1;i<=n;i++){
-        cout<<3*i<<endl;
+        cout<4<*i<<endl;
     }
 }
